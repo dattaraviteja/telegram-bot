@@ -1,0 +1,10 @@
+pillow
+requests
+qrcode
+python-telegram-bot
+openai
+torch
+transformers
+
+
+
